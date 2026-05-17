@@ -4,14 +4,14 @@
   "site_description": "AutoPilot Geo automatically publishes expert AI-optimized content that gets your business cited by ChatGPT, Gemini, Perplexity and Claude. 30 articles/month on autopilot. +60% traffic average.",
   "site_keywords": "AEO, answer engine optimization, AI content, ChatGPT visibility, SEO automation, AI search, content marketing",
   "category": "Computers/Internet/SEO",
-  "email": "support@autopilotgeo.com",
+  "email": "oben.rockman@gmail.com",
   "owner_name": "AutoPilot Geo Team",
   "submission_delay_min": 4,
   "submission_delay_max": 9,
   "headless": true,
   "timeout": 30,
   "max_retries": 2,
-  "directories_file": "directories_ai.txt",
+  "directories_file": "directories.txt",
   "results_file": "results_autopilotgeo.csv",
   "skip_already_submitted": true
 }

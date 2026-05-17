@@ -1,0 +1,33 @@
+timestamp,directory_url,status,message
+2026-05-17T11:31:11.320604,https://alternativeto.net/,no_form,Formulaire de soumission introuvable
+2026-05-17T11:31:16.037340,https://www.producthunt.com/,error,HTTP 403
+2026-05-17T11:31:27.930191,https://www.futurepedia.io/,no_form,Formulaire de soumission introuvable
+2026-05-17T11:32:25.722459,https://www.saashub.com/,no_fields,Aucun champ URL ou titre trouvé
+2026-05-17T11:32:32.293359,https://sourceforge.net/,error,HTTP 403
+2026-05-17T11:32:39.847877,https://www.g2.com/,error,HTTP 403
+2026-05-17T11:32:44.253359,https://www.capterra.com/,error,HTTP 403
+2026-05-17T11:33:32.549456,https://theresanaiforthat.com/,no_form,Formulaire de soumission introuvable
+2026-05-17T11:33:41.355928,https://www.toolify.ai/,error,HTTP 403
+2026-05-17T11:33:48.986667,https://topai.tools/,error,HTTP 403
+2026-05-17T11:33:55.071633,https://aitool.ai/,no_form,Formulaire de soumission introuvable
+2026-05-17T11:34:02.694082,https://www.aiscout.io/,error,"Page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at https://www.aiscout.io/
+Call log:
+  - navigating to ""https://www.aiscout.io/"", waiting until ""domcontentloaded""
+"
+2026-05-17T11:34:12.022368,https://fazier.com/,no_form,Formulaire de soumission introuvable
+2026-05-17T11:34:56.247175,https://uneed.best/,no_form,Formulaire de soumission introuvable
+2026-05-17T11:35:10.130653,https://supertools.therundown.ai/,no_fields,Aucun champ URL ou titre trouvé
+2026-05-17T11:35:23.867144,https://www.aitoolsguide.com/,rejected,Rejeté par le répertoire
+2026-05-17T11:35:31.992474,https://betalist.com/,error,HTTP 403
+2026-05-17T11:35:36.552330,https://peerlist.co/,error,"Page.goto: net::ERR_NAME_NOT_RESOLVED at https://peerlist.co/
+Call log:
+  - navigating to ""https://peerlist.co/"", waiting until ""domcontentloaded""
+"
+2026-05-17T11:36:12.606971,https://www.freeadstime.org/,error,HTTP 403
+2026-05-17T11:36:18.437057,https://www.classifiedsfactor.com/,error,HTTP 403
+2026-05-17T11:36:22.904560,https://www.wallclassifieds.com/,error,HTTP 403
+2026-05-17T11:36:29.338478,https://www.h1ad.com/,error,HTTP 403
+2026-05-17T11:36:37.723350,https://www.findermaster.com/,error,HTTP 403
+2026-05-17T11:36:44.766794,https://www.advertiseera.com/,error,HTTP 403
+2026-05-17T11:36:49.339228,https://www.giganticlist.com/,error,HTTP 403
+2026-05-17T11:36:58.126522,https://www.rectanglead.com/,error,HTTP 403

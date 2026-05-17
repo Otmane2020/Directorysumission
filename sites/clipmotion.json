@@ -4,14 +4,14 @@
   "site_description": "ClipMotion turns 1 product photo into 10 pro images in 2 minutes. No photographer needed. AI-powered background removal, lifestyle staging, and multi-platform formats for Shopify, Amazon and WooCommerce.",
   "site_keywords": "AI product photography, e-commerce images, product photo generator, Shopify images, AI image generator, product visualization",
   "category": "Computers/Internet/AI Tools",
-  "email": "contact@clipmotion.ai",
+  "email": "oben.rockman@gmail.com",
   "owner_name": "ClipMotion Team",
   "submission_delay_min": 4,
   "submission_delay_max": 9,
   "headless": true,
   "timeout": 30,
   "max_retries": 2,
-  "directories_file": "directories_ai.txt",
+  "directories_file": "directories.txt",
   "results_file": "results_clipmotion.csv",
   "skip_already_submitted": true
 }
