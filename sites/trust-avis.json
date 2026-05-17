@@ -1,0 +1,17 @@
+{
+  "site_url": "https://trust-avis.com",
+  "site_title": "Trust Avis — Plateforme d'avis vérifiés francophones",
+  "site_description": "Trust Avis est la plateforme d'avis en ligne de référence pour les consommateurs francophones. Plus de 540 000 avis vérifiés, 150 000 entreprises référencées. Gratuit pour les consommateurs.",
+  "site_keywords": "avis clients, avis vérifiés, réputation en ligne, e-réputation, plateforme avis, avis entreprises, France",
+  "category": "Business/Consumer Reviews",
+  "email": "contact@trust-avis.com",
+  "owner_name": "Trust Avis",
+  "submission_delay_min": 4,
+  "submission_delay_max": 9,
+  "headless": true,
+  "timeout": 30,
+  "max_retries": 2,
+  "directories_file": "directories_fr.txt",
+  "results_file": "results_trust-avis.csv",
+  "skip_already_submitted": true
+}
