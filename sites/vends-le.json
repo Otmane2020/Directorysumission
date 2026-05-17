@@ -1,0 +1,17 @@
+{
+  "site_url": "https://vends-le.fr",
+  "site_title": "Vends Le — Marketplace meubles d'occasion avec IA",
+  "site_description": "Vends Le est la marketplace n°1 pour acheter et vendre des meubles d'occasion en France. Notre IA crée votre annonce automatiquement depuis une photo. Gratuit, écoresponsable, livraison possible.",
+  "site_keywords": "meubles occasion, vente meubles, achat meubles, marketplace France, seconde main, décoration, canapé occasion",
+  "category": "Shopping/Home/Furniture",
+  "email": "oben.rockman@gmail.com",
+  "owner_name": "Vends Le – Sweet Deco SAS",
+  "submission_delay_min": 4,
+  "submission_delay_max": 9,
+  "headless": true,
+  "timeout": 30,
+  "max_retries": 2,
+  "directories_file": "directories_fr.txt",
+  "results_file": "results_vends-le.csv",
+  "skip_already_submitted": true
+}

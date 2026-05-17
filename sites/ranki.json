@@ -1,0 +1,17 @@
+{
+  "site_url": "https://ranki.ai",
+  "site_title": "Ranki.ai — GEO & Local AI Search Optimization",
+  "site_description": "Ranki.ai boosts your local business visibility in ChatGPT, Gemini and Perplexity. Track your AI ranking, auto-publish Google Business posts and reply to reviews with AI. Free plan available.",
+  "site_keywords": "GEO, generative engine optimization, AI search, ChatGPT SEO, local SEO, AI ranking, Google Business, review management",
+  "category": "Computers/Internet/SEO",
+  "email": "oben.rockman@gmail.com",
+  "owner_name": "Ranki.ai Team",
+  "submission_delay_min": 4,
+  "submission_delay_max": 9,
+  "headless": true,
+  "timeout": 30,
+  "max_retries": 2,
+  "directories_file": "directories.txt",
+  "results_file": "results_ranki.csv",
+  "skip_already_submitted": true
+}

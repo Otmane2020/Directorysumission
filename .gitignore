@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# Playwright
+playwright-report/
+
+# Logs & résultats
+submission*.log
+results*.csv
+submission_run_*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp

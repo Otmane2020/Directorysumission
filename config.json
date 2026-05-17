@@ -1,0 +1,17 @@
+{
+  "site_url": "https://votresite.com",
+  "site_title": "Mon Site Web",
+  "site_description": "Description de mon site web - courte et pertinente pour le référencement",
+  "site_keywords": "mot-clé1, mot-clé2, mot-clé3",
+  "category": "Business",
+  "email": "votre@email.com",
+  "owner_name": "Votre Nom",
+  "submission_delay_min": 3,
+  "submission_delay_max": 8,
+  "headless": true,
+  "timeout": 30,
+  "max_retries": 2,
+  "directories_file": "directories.txt",
+  "results_file": "results.csv",
+  "skip_already_submitted": true
+}
