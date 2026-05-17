@@ -12,8 +12,9 @@ venv/
 playwright-report/
 
 # Logs & résultats
-submission.log
-results.csv
+submission*.log
+results*.csv
+submission_run_*.log
 
 # IDE
 .vscode/
